@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="th" data-theme="dark" data-viewer-font="anthropic" style="color-scheme: dark;"><head>
+<meta charset="utf-8">
+<title>Granger Asian Games 2026 – วอลเลย์บอล</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style id="st">
+:root{--bg:#f5eedd;--card:#fffaf0;--ink:#2e2217;--mut:#7a6a58;--gold:#a87a1c;--red:#8a1f2d;--ok:#2f7d4f;--line:#e3d5b8;--hd:#5a1620;--warn:#c47a00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17110d;--card:#241b15;--ink:#f3e8d3;--mut:#b5a58e;--gold:#e0b14a;--red:#e0606e;--ok:#5cc489;--line:#3a2e24;--hd:#3b0f17;--warn:#f0a53a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17110d;--card:#241b15;--ink:#f3e8d3;--mut:#b5a58e;--gold:#e0b14a;--red:#e0606e;--ok:#5cc489;--line:#3a2e24;--hd:#3b0f17;--warn:#f0a53a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Sarabun',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.45}
+header{background:linear-gradient(135deg,var(--hd),#8a5a12);color:#fbf1da;padding:18px 16px;display:flex;gap:12px;align-items:center}
+header .cr{font-size:40px}header h1{margin:0;font-size:22px;letter-spacing:.3px}header p{margin:2px 0 0;font-size:13px;opacity:.9}
+main{max-width:860px;margin:0 auto;padding:12px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:14px}
+.mode{font-weight:700}.mode.r{color:var(--red)}.mode.v{color:var(--mut)}
+button,select{font:inherit;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 12px;cursor:pointer}
+button.p{background:var(--red);color:#fff;border-color:var(--red);font-weight:700}
+button:disabled{opacity:.5}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px}
+.tabs button{white-space:nowrap}.tabs button.on{background:var(--gold);color:#fff;border-color:var(--gold);font-weight:700}
+.now{background:var(--card);border:2px solid var(--gold);border-radius:12px;padding:10px 12px;margin-bottom:10px}
+.now small{color:var(--mut);display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+.card.live{border-color:var(--red);box-shadow:0 0 0 2px color-mix(in srgb,var(--red) 25%,transparent)}
+.hd{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:14px;margin-bottom:6px}
+.rd{color:var(--gold);font-weight:700}.tm{color:var(--mut)}
+.bd{margin-left:auto;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700;border:1px solid var(--line);color:var(--mut)}
+.bd.done{background:var(--ok);color:#fff;border-color:var(--ok)}.bd.live{background:var(--red);color:#fff;border-color:var(--red);animation:b 1.2s infinite}
+@keyframes b{50%{opacity:.55}}
+table{border-collapse:collapse;width:100%}
+.sb th{font-size:12px;color:var(--mut);font-weight:600;text-align:center;padding:2px 4px}
+.sb td{padding:6px 4px;text-align:center;border-top:1px solid var(--line);font-size:18px}
+.sb td.tn{text-align:left;font-size:16px;font-weight:600}
+.sb tr.win td{color:var(--ok);font-weight:700}.sb td.sw{font-weight:700;background:color-mix(in srgb,var(--gold) 14%,transparent)}
+.fl{display:none}.ph{color:var(--mut);font-style:italic;font-weight:400}
+input.sc{width:50px;height:42px;text-align:center;font:inherit;font-size:19px;font-weight:700;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+input.sc.warn{border-color:var(--warn);background:color-mix(in srgb,var(--warn) 15%,var(--bg))}
+.ft{font-size:14px;margin-top:6px;color:var(--mut)}.ft b{color:var(--ink)}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ev{text-align:center;color:var(--mut);padding:6px;font-size:14px;border:1px dashed var(--line);border-radius:10px;margin-bottom:10px}
+h3{margin:14px 0 6px;color:var(--red)}
+.tw{overflow-x:auto}.tb{font-size:14px;min-width:520px}.tb th,.tb td{padding:6px 5px;text-align:center;border-bottom:1px solid var(--line)}.tb .l{text-align:left}.tb tr.q td{background:color-mix(in srgb,var(--ok) 14%,transparent)}.tb td.pt{font-weight:700}
+.rk{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}.rk div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.tg .card{margin:0}.tg h4{margin:0 0 6px}.rb{width:100%}.tg li{list-style:none;display:flex;gap:8px;padding:2px 0;font-size:15px}.tg ul{margin:0;padding:0}.ps{color:var(--mut);width:34px;font-size:12px;padding-top:3px}
+.lg{width:56px;height:56px;border-radius:50%;object-fit:cover;background:#fff}.pz{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:10px;display:block;margin-bottom:8px;cursor:zoom-in}#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:12px;cursor:zoom-out}#lb img{max-width:100%;max-height:100%;border-radius:8px}.ru li{margin:4px 0}.note{font-size:13px;color:var(--mut);margin:6px 0}.tp{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}@media(max-width:560px){.tp{grid-template-columns:repeat(2,1fr)}}.tp button{padding:6px;text-align:center;line-height:1.3;display:block}.tp button.on{border-color:var(--gold);box-shadow:0 0 0 2px color-mix(in srgb,var(--gold) 40%,transparent)}.tp img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:8px;display:block;margin-bottom:5px}.tp b{display:block;font-size:14px}.tp small{display:block;color:var(--mut);font-size:12px}.tpt{margin:0 0 6px;font-size:14px;color:var(--mut)}.tpi{width:72px;height:90px;object-fit:cover;object-position:center;border-radius:6px;vertical-align:middle;margin-right:10px;cursor:zoom-in;display:inline-block}.tpe{background:var(--line);cursor:default}.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:6px 0 12px}.vs figure{margin:0;text-align:center}.vs img{width:100%;max-width:130px;margin:0 auto;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:12px;cursor:zoom-in;display:block}.vs figcaption{font-weight:700;margin-top:4px;font-size:14px}.vs .vt{font-weight:700;color:var(--gold);font-size:22px}.vs .ph0{width:100%;max-width:130px;margin:0 auto;aspect-ratio:4/5;border:1px dashed var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mut);padding:8px;font-size:14px;font-style:italic}
+</style>
+</head>
+<body>
+<header><img class="lg" id="lg" alt="Granger" width="56" height="56" src="/img/logo.png"><div class="cr" id="cr" style="display: none;">🏐</div><div><h1>Granger Asian Games 2026</h1><p>วอลเลย์บอล · สนามภูติอนันต์ 2 · วันอาทิตย์ที่ 20 ธันวาคม 2569</p></div></header>
+<main><div id="app"></div></main>
+<script id="appjs">
+const $=s=>document.querySelector(s),app=$('#app');
+let S={};
+S.sc=S.sc||{};S.live=S.live||{};S.lot=S.lot||{};
+let unlocked=false,perr='',pend=false,op={},tab='m',flt='',edit=false,dirty=false,msg='',conf=null,busy=false;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IMG={"KOR": "/img/KOR.jpg", "PHI": "/img/PHI.jpg", "AUS": "/img/AUS.jpg", "VIE": "/img/VIE.jpg", "CHN": "/img/CHN.jpg", "JPN": "/img/JPN.jpg", "IDN": "/img/IDN.jpg", "THA": "/img/THA.jpg"};
+const LOGO='/img/logo.png';
+const T={
+AUS:{n:'Australia',f:'',g:'A',ci:3,p:['ภูมิ','กางเต้น','บอส','กอล์ฟ','ไดม่อน','พรีม','สไปร์ท']},
+THA:{n:'Thailand',f:'',g:'A',ci:5,p:['เเม่นุ้น','แพร','เบ้น','โอเล่','ฟล๊ค','ปิ๊ก','เฮง']},
+IDN:{n:'Indonesia',f:'',g:'A',ci:2,p:['แฟ้ม','ซี','สงกรานต์','เตวิช','บอย','หลิว','ตัง']},
+JPN:{n:'Japan',f:'',g:'A',ci:5,p:['ปลาทู','เบียร์','ฟิล์ม','หนึ่ง','เปียโน','บาสเซอร์','น้อง']},
+PHI:{n:'Philippines',f:'',g:'B',ci:0,p:['เต้','ภีม','เอิร์ช','พิชา','ชานนท์','เอสม่อน','เเฟร์งค์']},
+VIE:{n:'Vietnam',f:'',g:'B',ci:4,p:['นิค','ริโต้','ออย','เสือ','โกโก้','นิวเยียร์','เบนซ์']},
+KOR:{n:'South Korea',f:'',g:'B',ci:4,p:['ตะวัน','เอ็นจอย','โจเซพ','สมาร์ท','เจมส์มี่เจมส์','ว้าว','เต']},
+CHN:{n:'China',f:'',g:'B',ci:2,p:['แวน','ก๊อป','ริสา','อาร์ม','เจสสิก้า','วิคเตอร์','เปรม']}};
+const POS=['OH 1','OP 1','OH 2','OP 2','MB','S','L'];
+const M=[
+[1,'g','รอบแบ่งสาย · สาย A','08:15','08:51','AUS','THA'],
+[2,'g','รอบแบ่งสาย · สาย B','08:53','09:29','KOR','CHN'],
+[3,'g','รอบแบ่งสาย · สาย A','09:31','10:07','IDN','JPN'],
+[4,'g','รอบแบ่งสาย · สาย B','10:09','10:45','PHI','KOR'],
+[5,'g','รอบแบ่งสาย · สาย A','10:47','11:23','AUS','IDN'],
+[6,'g','รอบแบ่งสาย · สาย B','11:40','12:16','PHI','VIE'],
+[7,'g','รอบแบ่งสาย · สาย A','12:18','12:54','THA','JPN'],
+[8,'g','รอบแบ่งสาย · สาย B','12:56','13:32','VIE','CHN'],
+[9,'g','รอบแบ่งสาย · สาย A','13:34','14:10','AUS','JPN'],
+[10,'g','รอบแบ่งสาย · สาย B','14:12','14:48','PHI','CHN'],
+[11,'g','รอบแบ่งสาย · สาย A','14:50','15:26','THA','IDN'],
+[12,'g','รอบแบ่งสาย · สาย B','15:28','16:04','VIE','KOR'],
+[13,'sf','รอบรองชนะเลิศ','16:06','16:47','A1','B2'],
+[14,'sf','รอบรองชนะเลิศ','16:49','17:30','B1','A2'],
+[15,'p','ชิงอันดับ 7','17:32','18:13','A4','B4'],
+[16,'p','ชิงอันดับ 5','18:15','18:56','A3','B3'],
+[17,'p','ชิงอันดับ 3','18:58','19:39','L13','L14'],
+[18,'f','ชิงชนะเลิศ','19:41','20:22','W13','W14']];
+const nm=c=>T[c].n;
+function R(m){
+ const id=m[0],t=m[1],raw=S.sc[id]||[];
+ const g=i=>{const x=raw[i];if(!x||x[0]===''||x[1]===''||x[0]==null||x[1]==null)return null;return[+x[0],+x[1]]};
+ const s=[g(0),g(1),g(2)];let wa=0,wb=0,pa=0,pb=0,n=0;
+ for(let i=0;i<2;i++){const x=s[i];if(!x)break;n++;pa+=x[0];pb+=x[1];x[0]>x[1]?wa++:x[1]>x[0]&&wb++}
+ const sf=t==='sf'||t==='f';
+ if(sf&&n===2&&wa===1&&wb===1&&s[2]){n=3;pa+=s[2][0];pb+=s[2][1];s[2][0]>s[2][1]?wa++:s[2][1]>s[2][0]&&wb++}
+ const need3=sf&&n===2&&wa===1&&wb===1;
+ let done=false,w=null,lotNeeded=false;
+ if(t==='g'){done=n===2;w=wa>wb?'a':wb>wa?'b':null}
+ else if(t==='p'){if(n===2){w=wa>wb?'a':wb>wa?'b':pa>pb?'a':pb>pa?'b':(S.lot[id]||null);lotNeeded=!w;done=!!w}}
+ else{done=n===3||(n===2&&wa!==wb);if(done)w=wa>wb?'a':wb>wa?'b':null}
+ return{s,n,wa,wb,pa,pb,done,w,need3,lotNeeded}}
+const st=m=>{const r=R(m);return r.done?'done':(S.live[m[0]]||r.n>0)?'live':'wait'};
+function table(g){
+ const row={};Object.keys(T).filter(c=>T[c].g===g).forEach(c=>row[c]={c,p:0,w:0,d:0,l:0,pf:0,pa:0,pts:0});
+ M.filter(m=>m[1]==='g'&&T[m[5]].g===g).forEach(m=>{const r=R(m);if(!r.done)return;const A=row[m[5]],B=row[m[6]];A.p++;B.p++;A.pf+=r.pa;A.pa+=r.pb;B.pf+=r.pb;B.pa+=r.pa;
+  if(r.w==='a'){A.w++;B.l++;A.pts+=3}else if(r.w==='b'){B.w++;A.l++;B.pts+=3}else{A.d++;B.d++;A.pts+=1.5;B.pts+=1.5}});
+ return Object.values(row).sort((x,y)=>y.pts-x.pts||y.pf-x.pf)}
+const gdone=g=>M.filter(m=>m[1]==='g'&&T[m[5]].g===g).every(m=>R(m).done);
+function slot(s){
+ if(T[s])return s;
+ if(/^[AB][1-4]$/.test(s))return gdone(s[0])?table(s[0])[+s[1]-1].c:null;
+ const m=M.find(x=>x[0]===+s.slice(1)),r=R(m);if(!r.done||!r.w)return null;
+ const a=slot(m[5]),b=slot(m[6]),w=r.w==='a'?a:b,l=r.w==='a'?b:a;return s[0]==='W'?w:l}
+const lab=s=>T[s]?T[s].n:/^[AB]\d$/.test(s)?['1st','2nd','3rd','4th'][s[1]-1]+' Group '+s[0]:(s[0]==='W'?'Winner Match ':'Loser Match ')+s.slice(1);
+const th=s=>{const c=slot(s);return c?'<span class="fl">'+T[c].f+'</span>'+esc(T[c].n):'<span class="ph">'+esc(lab(s))+'</span>'};
+const vsf=s=>{const c=slot(s);return c?'<figure><img data-z="'+c+'" src="'+IMG[c]+'" alt="โปสเตอร์ทีม '+esc(T[c].n)+'" loading="lazy"><figcaption>'+esc(T[c].n)+'</figcaption></figure>':'<figure><div class="ph0">'+esc(lab(s))+'</div></figure>'};
+function pic(s){const c=slot(s);return c?'<img class="tpi" data-z="'+c+'" src="'+IMG[c]+'" alt="โปสเตอร์ทีม '+esc(T[c].n)+'" loading="lazy">':'<span class="tpi tpe"></span>'}
+function card(m,mode){
+ const id=m[0],t=m[1],r=R(m),ta=slot(m[5]),tb=slot(m[6]),s=st(m),ed=mode&&edit&&ta&&tb;
+ const cols=(t==='sf'||t==='f')&&(r.need3||r.n===3)?3:2;
+ let h='<div class="card '+s+'"><div class="hd"><b>คู่ที่ '+id+'</b><span class="rd">'+esc(m[2])+'</span><span class="tm">🕒 '+m[3]+'–'+m[4]+'</span><span class="bd '+s+'">'+{done:'จบการแข่งขัน',live:'กำลังแข่ง',wait:'รอแข่ง'}[s]+'</span></div>';
+ if(!mode)h+='<div class="vs">'+vsf(m[5])+'<span class="vt">VS</span>'+vsf(m[6])+'</div>';
+ h+='<table class="sb"><tr><th></th>';
+ for(let i=0;i<cols;i++)h+='<th>'+(i===2?'เซตตัดสิน (15)':'เซต '+(i+1))+'</th>';
+ h+='<th>เซตที่ชนะ</th></tr>';
+ [0,1].forEach(j=>{
+  const k=j?'b':'a',sl=m[5+j];
+  h+='<tr class="'+(r.done&&r.w===k?'win':'')+'"><td class="tn">'+th(sl)+'</td>';
+  for(let i=0;i<cols;i++){
+   const v=((S.sc[id]||[])[i]||[])[j],has=v!==undefined&&v!==''&&v!==null,x=(S.sc[id]||[])[i]||[];
+   if(ed){const bad=x[0]!==undefined&&x[0]!==''&&x[1]!==undefined&&x[1]!==''&&(+x[0]===+x[1]||Math.max(+x[0],+x[1])!==(i===2?15:25));
+    h+='<td><input class="sc'+(bad?' warn':'')+'" type="text" inputmode="numeric" autocomplete="off" data-k="'+id+'-'+i+'-'+j+'" value="'+(has?esc(v):'')+'" aria-label="คะแนนเซต '+(i+1)+'"></td>'}
+   else{const o=x[1-j],win=has&&o!==undefined&&o!==''&&+v>+o;h+='<td'+(win?' class="sw"':'')+'>'+(has?esc(v):'–')+'</td>'}}
+  h+='<td>'+(r.n?(j?r.wb:r.wa):'–')+'</td></tr>'});
+ h+='</table>';
+ let f='';
+ if(!ta||!tb)f='รอผลคู่ก่อนหน้า ยังไม่ทราบทีมที่เข้าแข่ง';
+ else if(r.done){
+  if(t==='g')f=r.w?'<b>'+nm(r.w==='a'?ta:tb)+'</b> ชนะ '+(r.w==='a'?r.wa+'-'+r.wb:r.wb+'-'+r.wa)+' · ได้ 3 คะแนน':'<b>เสมอ 1-1</b> · ทีมละ 1.5 คะแนน';
+  else{f='ผู้ชนะ: <b>'+nm(r.w==='a'?ta:tb)+'</b>';if(t==='p'&&r.wa===r.wb)f+=r.pa!==r.pb?' (ตัดสินด้วยแต้มรวม '+r.pa+'-'+r.pb+')':' (ตัดสินด้วยการจับสลาก)'}}
+ else if(r.need3)f='เสมอ 1-1 เซต → ต้องแข่งเซตตัดสิน 15 แต้ม';
+ else if(r.lotNeeded)f='เสมอทั้งเซตและแต้มรวม → ต้องจับสลากหาผู้ชนะ';
+ if(f)h+='<div class="ft">'+f+'</div>';
+ if(ed){
+  h+='<div class="ctl">';
+  if(!r.done)h+='<button data-a="live" data-id="'+id+'">'+(S.live[id]?'⏸ ยกเลิกสถานะกำลังแข่ง':'🔴 เริ่มแข่ง')+'</button>';
+  if(r.lotNeeded)h+='<button data-a="lot" data-id="'+id+'" data-v="a">จับสลากได้: '+esc(nm(ta))+'</button><button data-a="lot" data-id="'+id+'" data-v="b">จับสลากได้: '+esc(nm(tb))+'</button>';
+  if(r.n||S.live[id]||S.lot[id])h+='<button data-a="clr" data-id="'+id+'">'+(conf===id?'กดอีกครั้งเพื่อยืนยันล้างผล':'ล้างผลคู่นี้')+'</button>';
+  h+='</div>'}
+ return h+'</div>'}
+function tpanel(){
+ const rec={};['A','B'].forEach(g=>table(g).forEach(x=>rec[x.c]=x));
+ let h='<p class="tpt">ทีมทั้งหมด · แตะที่ทีมเพื่อดูเฉพาะคู่ของทีมนั้น</p><div class="tp">';
+ Object.keys(T).sort((a,b)=>T[a].g<T[b].g?-1:T[a].g>T[b].g?1:0).forEach(c=>{const x=T[c],r=rec[c];
+  h+='<button data-a="tf" data-v="'+c+'" class="'+(flt===c?'on':'')+'" aria-label="'+esc(x.n)+'"><img src="'+IMG[c]+'" alt="โปสเตอร์ทีม '+esc(x.n)+'" loading="lazy"><b>'+esc(x.n)+'</b><small>สาย '+x.g+' · '+(r.p?'ชนะ '+r.w+' เสมอ '+r.d+' แพ้ '+r.l+' · '+r.pts+' คะแนน':'ยังไม่ได้แข่ง')+'</small></button>'});
+ return h+'</div>'}
+function matches(){
+ const live=M.filter(m=>st(m)==='live'),next=M.find(m=>st(m)==='wait'&&slot(m[5])&&slot(m[6]));
+ let h='';
+ const pick=live.length?live:next?[next]:[];
+ if(pick.length)h+='<div class="now"><small>'+(live.length?'🔴 กำลังแข่งขัน':'⏭ คู่ถัดไป')+'</small>'+pick.map(m=>'<div><b>คู่ที่ '+m[0]+'</b> · '+th(m[5])+' <span class="ph">vs</span> '+th(m[6])+' · '+m[3]+' น.</div>').join('')+'</div>';
+ h+='<div style="margin-bottom:10px"><select data-a="flt" aria-label="กรองตามทีม"><option value="">ทุกทีม</option>'+Object.keys(T).map(c=>'<option value="'+c+'"'+(flt===c?' selected':'')+'>'+T[c].f+' '+T[c].n+'</option>').join('')+'</select></div>';
+ const items=M.map(m=>({t:m[3],m}));
+ if(!flt){items.push({t:'11:30',ev:'🎺 พิธีเปิดงาน 11:30–11:40 น.'},{t:'20:22',ev:'🏆 พิธีมอบรางวัล 20:22–20:42 น.'})}
+ items.sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0);
+ items.forEach(it=>{if(it.ev){h+='<div class="ev">'+it.ev+'</div>';return}
+  if(flt&&slot(it.m[5])!==flt&&slot(it.m[6])!==flt)return;h+=card(it.m,false)});
+ return h}
+let TOKEN='';try{TOKEN=sessionStorage.getItem('gt')||''}catch(_){}unlocked=!!TOKEN;
+async function unlock(){const v=(($('#pin')||{}).value||'').trim();
+ try{const r=await fetch('/api/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({pin:v})});
+  if(r.ok){TOKEN=(await r.json()).token;unlocked=true;perr='';try{sessionStorage.setItem('gt',TOKEN)}catch(_){}}
+  else perr=r.status===429?'ลองผิดหลายครั้ง รอสักครู่แล้วลองใหม่':'รหัสไม่ถูกต้อง'}catch(_){perr='เชื่อมต่อเซิร์ฟเวอร์ไม่ได้'}
+ render()}
+function lockscr(){return '<div class="card" style="text-align:center"><div style="font-size:34px">🔒</div><h3 style="margin:6px 0">หน้ากรรมการ</h3><p class="note">กรอกรหัสเข้าเพื่อกรอกคะแนน</p><input id="pin" type="password" inputmode="numeric" autocomplete="off" placeholder="รหัสเข้า" style="font:inherit;font-size:20px;text-align:center;padding:8px;width:180px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"><div class="ctl" style="justify-content:center"><button class="p" data-a="unlock">เข้าสู่ระบบ</button></div>'+(perr?'<p style="color:var(--red)">'+perr+'</p>':'')+'</div>'}
+function entry(){if(!unlocked)return lockscr();
+ let h='<div class="now"><small>🔒 หน้านี้เห็นเฉพาะกรรมการ</small>กรอกคะแนนแต่ละเซตที่นี่ แล้วกด “บันทึกและเผยแพร่” ผลจะขึ้นที่หน้าตารางแข่งและหน้าคะแนนและอันดับของทุกคน</div><div style="margin-bottom:10px"><button data-a="pend" class="'+(pend?'p':'')+'">'+(pend?'✓ ':'')+'แสดงเฉพาะคู่ที่ยังไม่จบ</button></div>';
+ h+='<div style="margin-bottom:10px"><button data-a="lock">🔒 ล็อกหน้ากรรมการ</button></div>';M.forEach(m=>{if(pend&&R(m).done)return;h+=card(m,true)});
+ return h}
+function stand(){
+ let h='';
+ ['A','B'].forEach(g=>{
+  h+='<h3>สาย '+g+'</h3><div class="tw"><table class="tb"><tr><th>#</th><th class="l">ทีม</th><th>แข่ง</th><th>ชนะ</th><th>เสมอ</th><th>แพ้</th><th>แต้มได้</th><th>แต้มเสีย</th><th>+/-</th><th>คะแนน</th></tr>';
+  table(g).forEach((x,i)=>{h+='<tr class="'+(i<2&&x.p?'q':'')+'"><td>'+(i+1)+'</td><td class="l">'+T[x.c].f+' '+esc(nm(x.c))+'</td><td>'+x.p+'</td><td>'+x.w+'</td><td>'+x.d+'</td><td>'+x.l+'</td><td>'+x.pf+'</td><td>'+x.pa+'</td><td>'+(x.pf-x.pa)+'</td><td class="pt">'+x.pts+'</td></tr>'});
+  h+='</table></div>'});
+ h+='<p class="note">แถบเขียว = อันดับ 1–2 ของสาย เข้ารอบรองชนะเลิศ · ชนะ 2-0 ได้ 3 คะแนน, เสมอ 1-1 ได้ทีมละ 1.5 คะแนน · เสมอคะแนน ตัดสินด้วยแต้มได้รวมทุกเซต</p>';
+ h+='<h3>สรุปอันดับการแข่งขัน</h3><div class="rk">';
+ [[1,'W18','🥇'],[2,'L18','🥈'],[3,'W17','🥉'],[4,'L17',''],[5,'W16',''],[6,'L16',''],[7,'W15',''],[8,'L15','']].forEach(x=>{const c=slot(x[1]);h+='<div><b>'+(x[2]||'')+' อันดับ '+x[0]+'</b><br>'+(c?T[c].f+' '+esc(nm(c)):'<span class="ph">รอผลการแข่งขัน</span>')+'</div>'});
+ return h+'</div>'}
+function teams(){
+ let h='<p class="note">OH = Outside Hitter · OP = Opposite Hitter · MB = Middle Blocker · S = Setter · L = Libero · ⭐ = หัวหน้าทีม</p><div class="tg">';
+ Object.keys(T).sort((a,b)=>T[a].g<T[b].g?-1:T[a].g>T[b].g?1:0).forEach(c=>{const x=T[c];
+  h+='<div class="card"><h4>'+x.f+' '+esc(x.n)+' <span class="tm">· สาย '+x.g+'</span></h4><img class="pz" data-z="'+c+'" src="'+IMG[c]+'" alt="โปสเตอร์ทีม '+esc(x.n)+'" loading="lazy"><button class="rb" data-a="roster" data-v="'+c+'">'+(op[c]?'ซ่อนรายชื่อนักกีฬา ▴':'ดูรายชื่อนักกีฬา ▾')+'</button>'+(op[c]?'<ul>'+x.p.map((p,i)=>'<li><span class="ps">'+POS[i]+'</span><span>'+esc(p)+(i===x.ci?' ⭐':'')+'</span></li>').join('')+'</ul>':'')+'</div>'});
+ return h+'</div>'}
+function rules(){return '<div class="card ru"><ul><li><b>รอบแบ่งสาย</b> แข่งพบกันหมดในสาย 2 เซต เซตละ 25 แต้ม ไม่มีเซต 3 ไม่มีดิวส์ · ชนะ 2-0 ได้ 3 คะแนน เสมอ 1-1 ได้ทีมละ 1.5 คะแนน</li><li><b>เข้ารอบ</b> อันดับ 1–2 ของแต่ละสายเข้ารองชนะเลิศ ถ้าคะแนนเท่ากันดูแต้มได้รวมทุกเซตของรอบแบ่งสาย</li><li><b>รองชนะเลิศและชิงชนะเลิศ</b> ชนะ 2 ใน 3 เซต เซต 1–2 เซตละ 25 แต้ม ถ้า 1-1 เล่นเซตตัดสิน 15 แต้ม</li><li><b>ชิงอันดับ 7, 5 และ 3</b> แข่ง 2 เซต ถ้า 1-1 ดูแต้มรวม ถ้าแต้มรวมเท่ากันจับสลาก</li><li><b>เวลานอก</b> ทีมละ 1 ครั้งต่อแมตช์ ครั้งละ 30 วินาที</li><li><b>ผู้เล่นไม่ว่าง</b> ยืมผู้เล่นตำแหน่งเดียวกันจากทีมอื่นที่ไม่ได้แข่งในแมตช์นั้นได้ โดยจับสลากเป็นรายแมตช์</li><li><b>น้ำใจนักกีฬา</b> คำตัดสินของผู้ตัดสินถือเป็นที่สิ้นสุด · PLAY WITH HEART, WIN WITH PRIDE!</li></ul></div>'}
+function render(){
+ const ae=document.activeElement,k=ae&&ae.dataset&&ae.dataset.k;
+ const tabs=[['m','ตารางแข่ง'],['s','คะแนนและอันดับ'],['t','ทีมและนักกีฬา']].concat([['e','✏️ กรอกคะแนน (กรรมการ)']]);
+ edit=unlocked;
+ let h='<div class="bar"><div><span class="mode '+(edit?'r':'v')+'">'+(edit?'🟢 โหมดกรรมการ · กรอกคะแนนได้':'👀 โหมดผู้ชม · ดูได้อย่างเดียว')+'</span>'+(S.updated?'<div class="tm" style="font-size:12px">อัปเดตล่าสุด '+new Date(S.updated).toLocaleString('th-TH',{dateStyle:'short',timeStyle:'short'})+'</div>':'')+'</div>';
+ if(edit)h+='<div>'+(dirty?'<span style="color:var(--warn);font-size:13px">มีการแก้ไขที่ยังไม่บันทึก </span>':'')+(msg?'<span style="font-size:13px">'+esc(msg)+' </span>':'')+'<button class="p" data-a="save"'+(busy||!dirty?' disabled':'')+'>'+(busy?'กำลังบันทึก…':'💾 บันทึกและเผยแพร่')+'</button></div>';
+ h+='</div><div class="tabs">'+tabs.map(t=>'<button data-a="tab" data-v="'+t[0]+'" class="'+(tab===t[0]?'on':'')+'">'+t[1]+'</button>').join('')+'</div>';
+ h+={m:matches,s:stand,t:teams,r:rules,e:entry}[tab]();
+ app.innerHTML=h;
+ if(k){const n=app.querySelector('[data-k="'+k+'"]');if(n){n.focus();try{n.setSelectionRange(n.value.length,n.value.length)}catch(_){}}}}
+app.addEventListener('input',e=>{
+ const t=e.target;if(!t.classList||!t.classList.contains('sc')||!edit||!unlocked)return;
+ const p=t.dataset.k.split('-'),id=p[0],i=+p[1],j=+p[2],v=t.value.replace(/\D/g,'').slice(0,2);
+ const a=S.sc[id]=S.sc[id]||[['',''],['',''],['','']];a[i]=a[i]||['',''];a[i][j]=v===''?'':+v;
+ dirty=true;msg='';render()});
+const lb=document.createElement('div');lb.id='lb';lb.setAttribute('data-dyn','1');lb.innerHTML='<img alt="">';document.body.appendChild(lb);
+lb.onclick=()=>{lb.style.display='none'};
+app.addEventListener('click',e=>{const z=e.target.dataset&&e.target.dataset.z;if(z){lb.firstChild.src=IMG[z];lb.style.display='flex'}});
+app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='pin')unlock()});
+app.addEventListener('change',e=>{if(e.target.dataset.a==='flt'){flt=e.target.value;render()}});
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-a]');if(!b)return;const a=b.dataset.a,id=b.dataset.id;
+ if(a==='tab'){tab=b.dataset.v}
+ else if(a==='tf'){flt=flt===b.dataset.v?'':b.dataset.v}
+ else if(a==='roster'){op[b.dataset.v]=!op[b.dataset.v]}
+ else if(a==='pend'){pend=!pend}
+ else if(a==='lock'){unlocked=false;TOKEN='';try{sessionStorage.removeItem('gt')}catch(_){}}
+ else if(a==='unlock'){unlock();return}
+ else if(!edit&&a!=='tab')return;
+ else if(a==='live'){S.live[id]=!S.live[id];dirty=true}
+ else if(a==='lot'){S.lot[id]=b.dataset.v;dirty=true}
+ else if(a==='clr'){if(conf!==id){conf=id}else{delete S.sc[id];delete S.live[id];delete S.lot[id];conf=null;dirty=true}}
+ else if(a==='save'){save();return}
+ render()});
+async function save(){
+ if(busy||!unlocked)return;busy=true;msg='';render();
+ try{const r=await fetch('/api/state',{method:'POST',headers:{'content-type':'application/json','x-admin-token':TOKEN},body:JSON.stringify({sc:S.sc,live:S.live,lot:S.lot})});
+  if(r.status===401){unlocked=false;TOKEN='';try{sessionStorage.removeItem('gt')}catch(_){}perr='รหัสหมดอายุ กรุณากรอกรหัสใหม่';throw new Error('auth')}
+  if(!r.ok)throw new Error('bad');
+  const d=await r.json();S={sc:d.sc||{},live:d.live||{},lot:d.lot||{},updated:d.updated||null};dirty=false;msg='บันทึกแล้ว'}
+ catch(e){msg='บันทึกไม่สำเร็จ ลองอีกครั้ง'}
+ busy=false;render()}
+function apply(d){if(dirty&&edit)return;S={sc:d.sc||{},live:d.live||{},lot:d.lot||{},updated:d.updated||null};render()}
+async function load(){try{const r=await fetch('/api/state',{cache:'no-store'});if(r.ok)apply(await r.json())}catch(_){}}
+function startLive(){if(!window.EventSource)return;const es=new EventSource('/api/stream');es.onmessage=e=>{try{apply(JSON.parse(e.data))}catch(_){}}}
+$('#lg').src=LOGO;$('#cr').style.display='none';
+render();load();startLive();setInterval(load,30000);
+</script>
+
+
+</body></html>

@@ -1,0 +1,1 @@
+{ "name": "granger-asian-games-2026-volleyball", "version": "1.0.0", "private": true, "description": "Live volleyball scoreboard", "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=18" } }
